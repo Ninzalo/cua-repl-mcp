@@ -1,0 +1,21 @@
+{
+  "name": "cua-repl",
+  "version": "0.1.0",
+  "description": "Standalone MCP server: persistent JS REPL over a cua-style desktop-automation API (Codex-computer-use style), powered by cua-driver.",
+  "type": "module",
+  "bin": {
+    "cua-repl": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "acorn": "^8.14.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "private": true
+}
